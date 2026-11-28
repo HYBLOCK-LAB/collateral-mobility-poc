@@ -6,7 +6,7 @@ HYBLOCK의 기관 간 국채 담보 이동성 개념검증(PoC) 프로젝트. �
 
 **주요 결과.** 자동화된 로컬 환경에서 독립 DB/API의 정상 처리시간이 더 짧았다. Canton은 CCP 배정과 담보 사용권 잠금을 하나의 원장 거래로 함께 확정하였다. 동등한 공동 확정을 지원하는 비블록체인 대안은 비교 대상에 포함하지 않았다. 본 PoC에서 블록체인만 가능한 기능은 확인하지 못했다.
 
-[최종 연구 보고서 (PDF)](docs/report.pdf) · [공개 실험 데이터](docs/evidence/)
+[심화세션 보고서 (PDF)](docs/report.pdf) · [보고서 본문 (Markdown)](docs/report.md) · [공개 실험 데이터](docs/evidence/)
 
 ## 비교 설계
 
